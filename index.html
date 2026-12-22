@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>熊出没 · 首页</title>
+    <link href="CSS/site.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <!-- 顶部横幅 -->
+    <header class="banner">
+        <p class="login-link"><a href="login.html">登入/注册</a></p>
+        <div>
+            <h1>🐻 熊出没 🐻</h1>
+            <p class="sub">保护森林 · 欢乐同行 —— 走进狗熊岭的故事</p>
+        </div>
+    </header>
+
+    <!-- 主导航 -->
+    <nav aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="characters.html">角色介绍</a></li>
+            <li><a href="stories.html">经典剧情</a></li>
+            <li><a href="movies.html">大电影</a></li>
+        </ul>
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="搜索角色、剧情…">
+            <button type="submit">搜索</button>
+        </form>
+    </nav>
+
+    <!-- 主体两栏 -->
+    <div class="layout">
+        <div class="main-col">
+            <section class="panel">
+                <h1>欢迎来到狗熊岭</h1>
+                <p>《熊出没》讲述熊大、熊二两兄弟为保护森林家园，与伐木工光头强斗智斗勇的欢乐故事。这里有笑有泪，也有关于友情、勇气与环保的温暖启示。</p>
+                <p class="search-tip" id="searchTip"></p>
+
+                <figure class="hero-image">
+                    <img src="images/hero-family.png" alt="熊出没主要角色大合影">
+                    <figcaption>《熊出没》主要角色大合影</figcaption>
+                </figure>
+
+                <h2>今日主角 · 熊大</h2>
+                <h3>狗熊岭的守护者</h3>
+                <p data-key="熊大 聪明 守护森林">熊大是熊二的哥哥，头脑聪明、遇事冷静，总能想出办法阻止光头强砍树，是森林里值得信赖的"智囊"。</p>
+
+                <h2>今日主角 · 熊二</h2>
+                <h3>憨厚可爱的力量担当</h3>
+                <p data-key="熊二 憨厚 力气 蜂蜜">熊二憨厚直率、贪吃爱睡，尤其钟爱蜂蜜。虽然常常闹笑话，但关键时刻力大无穷，和哥哥一起守护家园。</p>
+
+                <hr>
+                <h2>主要角色一览</h2>
+                <table>
+                    <tr><th>角色</th><th>身份</th><th>特点</th></tr>
+                    <tr data-key="熊大 哥哥 聪明"><td>熊大</td><td>森林守护者</td><td>机智冷静</td></tr>
+                    <tr data-key="熊二 弟弟 憨厚"><td>熊二</td><td>力量担当</td><td>憨厚贪吃</td></tr>
+                    <tr data-key="光头强 伐木工 导游"><td>光头强</td><td>伐木工／导游</td><td>聪明执着</td></tr>
+                    <tr data-key="蹦蹦 松鼠"><td>蹦蹦</td><td>松鼠</td><td>活泼机灵</td></tr>
+                    <tr data-key="萝卜头 地鼠"><td>萝卜头</td><td>地鼠</td><td>胆小可爱</td></tr>
+                </table>
+            </section>
+        </div>
+
+        <aside class="side-col">
+            <section class="panel">
+                <h2>🐝 精彩分类</h2>
+                <ul>
+                    <li><a href="characters.html">角色介绍</a></li>
+                    <li><a href="stories.html">经典剧情</a></li>
+                    <li><a href="movies.html">大电影</a></li>
+                    <li>森林环保小知识</li>
+                    <li>经典台词</li>
+                </ul>
+            </section>
+            <section class="panel">
+                <h2>🌟 悄悄话</h2>
+                <p>搜索框可以筛选本页内容，试试输入"熊二"看看。</p>
+            </section>
+        </aside>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="actions">
+        <button type="button">点赞</button>
+        <button type="button">转发</button>
+        <button type="button">收藏</button>
+    </div>
+    <section class="comment-section" aria-label="评论区">
+        <h2>评论区</h2>
+        <form class="comment-form" id="commentForm">
+            <input type="text" id="commentName" placeholder="你的昵称" maxlength="20" required>
+            <button type="submit">发表评论</button><br>
+            <textarea id="commentText" placeholder="说点什么吧……" maxlength="300" required></textarea>
+        </form>
+        <div class="comment-list" id="commentList"></div>
+    </section>
+    <footer>
+        <hr>
+        <p>联系方式：180*****************<br>地址：遂宁工程职业学院</p>
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>熊出没 · 角色介绍</title>
+    <link href="CSS/site.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header class="banner">
+        <p class="login-link"><a href="login.html">登入/注册</a></p>
+        <div>
+            <h1>🐻 熊出没 🐻</h1>
+            <p class="sub">角色介绍 —— 认识狗熊岭的伙伴们</p>
+        </div>
+    </header>
+
+    <nav aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="characters.html">角色介绍</a></li>
+            <li><a href="stories.html">经典剧情</a></li>
+            <li><a href="movies.html">大电影</a></li>
+        </ul>
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="搜索角色…">
+            <button type="submit">搜索</button>
+        </form>
+    </nav>
+
+    <div class="layout">
+        <div class="main-col">
+            <section class="panel">
+                <h1>角色介绍</h1>
+                <p class="search-tip" id="searchTip"></p>
+
+                <div class="cards">
+                    <div class="role-card" data-key="熊大 哥哥 聪明 守护森林 智囊">
+                        <div class="face">🐻</div>
+                        <h3>熊大</h3>
+                        <p>哥哥，头脑聪明、沉着冷静，森林的守护者与"智囊"，总能想出妙计保护家园。</p>
+                    </div>
+                    <div class="role-card" data-key="熊二 弟弟 憨厚 力气 蜂蜜">
+                        <div class="face">🐻‍❄️</div>
+                        <h3>熊二</h3>
+                        <p>弟弟，憨厚可爱、贪吃爱睡，最爱蜂蜜。力气惊人，是关键时刻的力量担当。</p>
+                    </div>
+                    <div class="role-card" data-key="光头强 伐木工 导游 聪明 锯子">
+                        <div class="face">🪓</div>
+                        <h3>光头强</h3>
+                        <p>曾经的伐木工，后来成为导游。聪明执着、屡败屡战，是熊兄弟亦敌亦友的伙伴。</p>
+                    </div>
+                    <div class="role-card" data-key="蹦蹦 松鼠 活泼 机灵">
+                        <div class="face">🐿️</div>
+                        <h3>蹦蹦</h3>
+                        <p>活泼机灵的小松鼠，熊兄弟的好朋友，常为大家传递消息。</p>
+                    </div>
+                    <div class="role-card" data-key="萝卜头 地鼠 胆小 可爱">
+                        <div class="face">🐹</div>
+                        <h3>萝卜头</h3>
+                        <p>胆小可爱的小地鼠，喜欢胡萝卜，住在地洞里，是森林里的开心果。</p>
+                    </div>
+                    <div class="role-card" data-key="吉吉 猴子 国王 毛毛">
+                        <div class="face">🐵</div>
+                        <h3>吉吉</h3>
+                        <p>自封"森林之王"的猴子，爱耍帅，与跟班毛毛一起闹出不少笑话。</p>
+                    </div>
+                    <div class="role-card" data-key="涂涂 猫头鹰 迷糊">
+                        <div class="face">🦉</div>
+                        <h3>涂涂</h3>
+                        <p>有点迷糊的猫头鹰，森林里的"快递员"，常常睡过头。</p>
+                    </div>
+                    <div class="role-card" data-key="团子 雪岭熊风 小白熊 朋友">
+                        <div class="face">🐻‍❄️</div>
+                        <h3>团子</h3>
+                        <p>《雪岭熊风》中的小白熊，温柔善良，与熊二结下深厚友谊。</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="side-col">
+            <section class="panel">
+                <h2>🐝 精彩分类</h2>
+                <ul>
+                    <li><a href="characters.html">角色介绍</a></li>
+                    <li><a href="stories.html">经典剧情</a></li>
+                    <li><a href="movies.html">大电影</a></li>
+                    <li>森林环保小知识</li>
+                    <li>经典台词</li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <div class="actions">
+        <button type="button">点赞</button>
+        <button type="button">转发</button>
+        <button type="button">收藏</button>
+    </div>
+    <section class="comment-section" aria-label="评论区">
+        <h2>评论区</h2>
+        <form class="comment-form" id="commentForm">
+            <input type="text" id="commentName" placeholder="你的昵称" maxlength="20" required>
+            <button type="submit">发表评论</button><br>
+            <textarea id="commentText" placeholder="说点什么吧……" maxlength="300" required></textarea>
+        </form>
+        <div class="comment-list" id="commentList"></div>
+    </section>
+    <footer>
+        <hr>
+        <p>联系方式：180*****************<br>地址：遂宁工程职业学院</p>
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>熊出没 · 大电影</title>
+    <link href="CSS/site.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header class="banner">
+        <p class="login-link"><a href="login.html">登入/注册</a></p>
+        <div>
+            <h1>🐻 熊出没 🐻</h1>
+            <p class="sub">大电影 —— 银幕上的狗熊岭</p>
+        </div>
+    </header>
+
+    <nav aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="characters.html">角色介绍</a></li>
+            <li><a href="stories.html">经典剧情</a></li>
+            <li><a href="movies.html">大电影</a></li>
+        </ul>
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="搜索电影…">
+            <button type="submit">搜索</button>
+        </form>
+    </nav>
+
+    <div class="layout">
+        <div class="main-col">
+            <section class="panel">
+                <h1>熊出没大电影</h1>
+                <p class="search-tip" id="searchTip"></p>
+
+                <div data-key="夺宝熊兵 2014 森林 冒险">
+                    <h2>《熊出没之夺宝熊兵》</h2>
+                    <h3>森林冒险的开端</h3>
+                    <p>熊大熊二与光头强围绕神秘包裹展开较量，一场充满笑料的森林冒险就此展开。</p>
+                </div>
+
+                <div data-key="雪岭熊风 2015 团子 友情 雪山">
+                    <h2>《熊出没之雪岭熊风》</h2>
+                    <h3>雪山之约</h3>
+                    <p>熊二与小白熊团子相识相知，在雪山之上谱写了一段关于信任与守护的动人故事。</p>
+                </div>
+
+                <div data-key="熊心归来 2016 马戏团 梦想">
+                    <h2>《熊出没之熊心归来》</h2>
+                    <h3>追寻梦想</h3>
+                    <p>熊大来到马戏团，在掌声与诱惑中重新思考家园与友情的真正意义。</p>
+                </div>
+
+                <div data-key="变形记 2018 微观 冒险 父子">
+                    <h2>《熊出没·变形记》</h2>
+                    <h3>微观世界奇遇</h3>
+                    <p>一场意外让众人变小，在微观世界里经历惊险冒险，也读懂了亲情与陪伴。</p>
+                </div>
+
+                <div data-key="原始时代 2019 史前 部落 勇气">
+                    <h2>《熊出没·原始时代》</h2>
+                    <h3>穿越远古</h3>
+                    <p>熊兄弟意外来到原始时代，与史前伙伴并肩冒险，用勇气书写新的传奇。</p>
+                </div>
+
+                <div data-key="狂野大陆 2021 竞赛 游戏 快乐">
+                    <h2>《熊出没·狂野大陆》</h2>
+                    <h3>欢乐竞赛</h3>
+                    <p>在充满奇幻的狂野大陆上，一场关于快乐与选择的竞技之旅精彩上演。</p>
+                </div>
+            </section>
+        </div>
+
+        <aside class="side-col">
+            <section class="panel">
+                <h2>🐝 精彩分类</h2>
+                <ul>
+                    <li><a href="characters.html">角色介绍</a></li>
+                    <li><a href="stories.html">经典剧情</a></li>
+                    <li><a href="movies.html">大电影</a></li>
+                    <li>森林环保小知识</li>
+                    <li>经典台词</li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <div class="actions">
+        <button type="button">点赞</button>
+        <button type="button">转发</button>
+        <button type="button">收藏</button>
+    </div>
+    <section class="comment-section" aria-label="评论区">
+        <h2>评论区</h2>
+        <form class="comment-form" id="commentForm">
+            <input type="text" id="commentName" placeholder="你的昵称" maxlength="20" required>
+            <button type="submit">发表评论</button><br>
+            <textarea id="commentText" placeholder="说点什么吧……" maxlength="300" required></textarea>
+        </form>
+        <div class="comment-list" id="commentList"></div>
+    </section>
+    <footer>
+        <hr>
+        <p>联系方式：180*****************<br>地址：遂宁工程职业学院</p>
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>

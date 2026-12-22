@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>熊出没 · 登入</title>
+    <link href="CSS/site.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header class="banner">
+        <p class="login-link"><a href="login.html">登入/注册</a></p>
+        <div>
+            <h1>🐻 熊出没 🐻</h1>
+            <p class="sub">保护森林 · 欢乐同行 —— 走进狗熊岭的故事</p>
+        </div>
+    </header>
+
+    <nav aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="characters.html">角色介绍</a></li>
+            <li><a href="stories.html">经典剧情</a></li>
+            <li><a href="movies.html">大电影</a></li>
+        </ul>
+    </nav>
+
+    <div class="auth-wrap">
+        <section class="auth-card">
+            <h1>欢迎回来</h1>
+            <p class="auth-sub">登入后即可参与站内互动</p>
+            <form id="loginForm">
+                <label for="loginUser">用户名</label>
+                <input type="text" id="loginUser" placeholder="请输入用户名" required>
+                <label for="loginPass">密码</label>
+                <input type="password" id="loginPass" placeholder="请输入密码" required>
+                <button type="submit" class="auth-btn">登 入</button>
+                <p class="auth-msg" id="loginMsg"></p>
+            </form>
+            <p class="auth-alt">还没有账号？<a href="register.html">立即注册</a></p>
+            <p class="auth-note">演示站点：账号信息仅保存在本机浏览器，不会上传服务器。</p>
+        </section>
+    </div>
+
+    <footer>
+        <hr>
+        <p>联系方式：180*****************<br>地址：遂宁工程职业学院</p>
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>熊出没 · 经典剧情</title>
+    <link href="CSS/site.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header class="banner">
+        <p class="login-link"><a href="login.html">登入/注册</a></p>
+        <div>
+            <h1>🐻 熊出没 🐻</h1>
+            <p class="sub">经典剧情 —— 那些让人回味的故事</p>
+        </div>
+    </header>
+
+    <nav aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="characters.html">角色介绍</a></li>
+            <li><a href="stories.html">经典剧情</a></li>
+            <li><a href="movies.html">大电影</a></li>
+        </ul>
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="搜索剧情…">
+            <button type="submit">搜索</button>
+        </form>
+    </nav>
+
+    <div class="layout">
+        <div class="main-col">
+            <section class="panel">
+                <h1>经典剧情</h1>
+                <p class="search-tip" id="searchTip"></p>
+
+                <div data-key="森林 保护 砍树 光头强">
+                    <h2>守护森林</h2>
+                    <p>光头强奉命砍树，熊大熊二想方设法阻止。一次次斗智斗勇中，三人的关系也在不知不觉中发生着变化。</p>
+                </div>
+
+                <div data-key="冬天 过年 温暖 团聚">
+                    <h2>冬日温暖</h2>
+                    <p>寒冷的冬天里，狗熊岭的伙伴们互相帮助、共度难关，诠释了陪伴与友情的温暖。</p>
+                </div>
+
+                <div data-key="蜂蜜 熊二 贪吃 趣事">
+                    <h2>蜂蜜趣事</h2>
+                    <p>熊二为了蜂蜜闹出各种笑话，却也凭着一腔真诚，一次次化解了森林里的危机。</p>
+                </div>
+
+                <div data-key="环保 家园 植树 绿色">
+                    <h2>绿色家园</h2>
+                    <p>从砍树到种树，光头强和熊兄弟一起守护绿水青山，传递保护环境、爱护家园的理念。</p>
+                </div>
+
+                <div data-key="友情 伙伴 互助 成长">
+                    <h2>友情成长</h2>
+                    <p>吵吵闹闹却又彼此牵挂，伙伴们在欢笑与泪水中学会理解与包容，一起慢慢成长。</p>
+                </div>
+
+                <hr>
+                <h2>经典台词</h2>
+                <table>
+                    <tr><th>角色</th><th>台词</th></tr>
+                    <tr data-key="熊大 保护森林"><td>熊大</td><td>"保护森林，熊熊有责！"</td></tr>
+                    <tr data-key="熊二 蜂蜜"><td>熊二</td><td>"俺要吃蜂蜜！"</td></tr>
+                    <tr data-key="光头强 伐木"><td>光头强</td><td>"可恶的熊！又来捣乱！"</td></tr>
+                </table>
+            </section>
+        </div>
+
+        <aside class="side-col">
+            <section class="panel">
+                <h2>🐝 精彩分类</h2>
+                <ul>
+                    <li><a href="characters.html">角色介绍</a></li>
+                    <li><a href="stories.html">经典剧情</a></li>
+                    <li><a href="movies.html">大电影</a></li>
+                    <li>森林环保小知识</li>
+                    <li>经典台词</li>
+                </ul>
+            </section>
+        </aside>
+    </div>
+
+    <div class="actions">
+        <button type="button">点赞</button>
+        <button type="button">转发</button>
+        <button type="button">收藏</button>
+    </div>
+    <section class="comment-section" aria-label="评论区">
+        <h2>评论区</h2>
+        <form class="comment-form" id="commentForm">
+            <input type="text" id="commentName" placeholder="你的昵称" maxlength="20" required>
+            <button type="submit">发表评论</button><br>
+            <textarea id="commentText" placeholder="说点什么吧……" maxlength="300" required></textarea>
+        </form>
+        <div class="comment-list" id="commentList"></div>
+    </section>
+    <footer>
+        <hr>
+        <p>联系方式：180*****************<br>地址：遂宁工程职业学院</p>
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>
