@@ -1,0 +1,190 @@
+/* ============ 熊出没主题站 · 全站样式 ============ */
+* { box-sizing: border-box; }
+body{
+    margin:0;
+    font-family:"Microsoft YaHei", sans-serif;
+    line-height:1.7;
+    color:#333;
+    background:#eaf4e4;
+    min-height:100vh;
+}
+
+/* 固定森林背景层：轻微提亮 + 增强色彩，保留文字可读的浅色区域 */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background:
+        linear-gradient(180deg,
+            rgba(255,255,255,.28) 0%,
+            rgba(255,255,255,.14) 45%,
+            rgba(255,255,255,.38) 100%),
+        url("../images/forest-bg.jpg") center center / cover no-repeat;
+    filter:saturate(1.28) contrast(1.06);
+}
+a{ color:#2f6b3a; }
+
+/* 顶部横幅 */
+.banner{
+    position:relative;
+    background:linear-gradient(135deg,#3e8e5a 0%,#6fbf73 55%,#a7d8a2 100%);
+    min-height:120px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:16px 20px;
+    color:#fff;
+}
+.banner h1{
+    margin:0;
+    font-size:30px;
+    letter-spacing:4px;
+    text-shadow:0 2px 6px rgba(0,0,0,.25);
+}
+.banner .sub{ margin:4px 0 0; font-size:14px; opacity:.92; }
+.banner .login-link{ position:absolute; top:14px; right:18px; margin:0; }
+.banner .login-link a{
+    color:#fff; text-decoration:none;
+    background:rgba(0,0,0,.32);
+    padding:6px 14px; border-radius:14px; font-size:13px;
+}
+
+/* 主导航：横排 + 搜索框靠右 */
+nav{
+    display:flex; align-items:center; flex-wrap:wrap; gap:12px;
+    padding:8px 20px; background:#eef5e9; border-bottom:2px solid #cfe4c6;
+}
+nav ul{ display:flex; list-style:none; margin:0; padding:0; gap:6px; }
+nav ul li{ margin:0; padding:0; }
+nav ul li a{
+    display:inline-block; padding:6px 14px; color:#2c4a30;
+    text-decoration:none; border-radius:14px;
+}
+nav ul li a:hover{ background:#5aa868; color:#fff; }
+nav form{ margin:0 0 0 auto; padding:0; }
+nav form input[type="text"]{
+    padding:5px 10px; border:1px solid #bbb; border-radius:14px; width:170px;
+}
+nav form button{
+    margin-left:6px; padding:5px 14px; border:none; border-radius:14px;
+    background:#5aa868; color:#fff; cursor:pointer;
+}
+
+/* 主体两栏 */
+.layout{
+    display:flex; gap:16px; max-width:1080px; margin:18px auto; padding:0 16px;
+    align-items:flex-start;
+}
+.main-col{ flex:1; min-width:0; }
+.side-col{ width:220px; flex-shrink:0; }
+.panel{
+    background:#fff; border:1px solid #e0ead8; border-radius:10px;
+    padding:16px 20px; margin-bottom:16px;
+}
+.panel h1{ font-size:22px; margin:0 0 12px; color:#2f6b3a; }
+.panel h2{ font-size:18px; margin:18px 0 6px; color:#3e8e5a; }
+.panel h3{ font-size:15px; margin:12px 0 4px; color:#666; font-weight:normal; }
+.panel p{ margin:6px 0; }
+.side-col h2{ font-size:17px; color:#2f6b3a; margin:0 0 10px; }
+.side-col ul{ list-style:none; margin:0; padding:0; }
+.side-col li{ padding:5px 0; border-bottom:1px dashed #e0ead8; }
+
+/* 角色 / 作品表格 */
+table{ width:100%; border-collapse:collapse; margin-top:8px; }
+th,td{ border:1px solid #d8e6d0; padding:8px 10px; text-align:left; }
+th{ background:#eaf4e4; color:#2f6b3a; }
+
+/* 登录 / 注册页 */
+.auth-wrap{ max-width:420px; margin:36px auto; padding:0 16px; }
+.auth-card{
+    background:#fff; border:1px solid #e0ead8; border-radius:12px;
+    padding:26px 30px; box-shadow:0 8px 24px rgba(0,0,0,.08);
+}
+.auth-card h1{ margin:0 0 4px; font-size:24px; color:#2f6b3a; text-align:center; }
+.auth-card .auth-sub{ margin:0 0 18px; text-align:center; color:#888; font-size:13px; }
+.auth-card label{ display:block; margin:14px 0 6px; font-size:14px; color:#444; }
+.auth-card input[type="text"], .auth-card input[type="password"]{
+    width:100%; padding:10px 12px; border:1px solid #cfe0c6; border-radius:8px;
+    font-size:14px; box-sizing:border-box;
+}
+.auth-card input:focus{ outline:none; border-color:#5aa868; box-shadow:0 0 0 3px rgba(90,168,104,.15); }
+.auth-btn{
+    width:100%; margin-top:22px; padding:11px; border:none; border-radius:8px;
+    background:#5aa868; color:#fff; font-size:15px; cursor:pointer;
+}
+.auth-btn:hover{ background:#4a9357; }
+.auth-alt{ margin-top:18px; text-align:center; font-size:13px; color:#777; }
+.auth-alt a{ color:#2f6b3a; font-weight:bold; }
+.auth-msg{ min-height:20px; margin:10px 0 0; text-align:center; font-size:13px; color:#c0392b; }
+.auth-note{ margin:16px 0 0; text-align:center; font-size:11px; color:#999; }
+
+/* 首页主视觉图 */
+.hero-image{ margin:14px 0 18px; text-align:center; }
+.hero-image img{
+    display:block; width:100%; max-width:720px; margin:0 auto;
+    border:1px solid #d8e6d0; border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,.18);
+}
+.hero-image figcaption{ margin-top:6px; color:#666; font-size:13px; }
+
+/* 角色卡片 */
+.cards{ display:flex; flex-wrap:wrap; gap:12px; }
+.role-card{
+    flex:1 1 220px; background:#f7fbf4; border:1px solid #d8e6d0;
+    border-radius:10px; padding:12px 14px;
+}
+.role-card .face{ font-size:40px; }
+.role-card h3{ margin:6px 0 4px; color:#2f6b3a; font-size:16px; }
+
+/* 点赞/转发/收藏 */
+.actions{ text-align:center; padding:6px 0; }
+.actions button{
+    border:none; border-radius:10px; padding:7px 18px; margin:0 6px;
+    background:#5aa868; color:#fff; cursor:pointer; font-size:13px;
+}
+
+/* 评论区（紧凑） */
+.comment-section{
+    max-width:340px; margin:12px auto; text-align:left;
+    background:#fbf8f2; border:1px solid #e6d9c2; border-radius:6px;
+    padding:8px 10px; font-size:12px;
+}
+.comment-section h2{
+    margin:0 0 6px; font-size:13px; color:#6b4a2a;
+    border-bottom:1px solid #e6d9c2; padding-bottom:4px;
+}
+.comment-form input[type="text"]{
+    padding:4px 6px; border:1px solid #ccc; border-radius:4px;
+    margin-right:4px; width:100px; font-size:12px;
+}
+.comment-form textarea{
+    width:100%; height:34px; padding:4px 6px; border:1px solid #ccc;
+    border-radius:4px; margin:5px 0; box-sizing:border-box;
+    resize:vertical; font-size:12px;
+}
+.comment-form button{
+    padding:4px 10px; border:none; border-radius:10px;
+    background:#c98a3c; color:#fff; cursor:pointer; font-size:12px;
+}
+.comment-list{ margin-top:6px; }
+.comment-item{
+    background:#fff; border:1px solid #eee; border-radius:5px;
+    padding:4px 8px; margin-bottom:5px; font-size:12px;
+}
+.comment-meta{ font-size:10px; color:#999; margin-bottom:2px; }
+.comment-name{ font-weight:bold; color:#6b4a2a; }
+.comment-text{ color:#333; line-height:1.4; }
+.comment-empty{ color:#999; font-size:11px; text-align:center; padding:6px; }
+
+/* 页脚 */
+footer{ text-align:center; padding:10px 0 26px; color:#777; font-size:13px; }
+footer hr{ border:none; border-top:1px solid #d8e6d0; width:80%; }
+
+/* 搜索命中提示 */
+.search-tip{ text-align:center; color:#888; font-size:13px; min-height:18px; }
+
+@media (max-width:760px){
+    .layout{ flex-direction:column; }
+    .side-col{ width:100%; }
+}
